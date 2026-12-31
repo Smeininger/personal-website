@@ -66,7 +66,7 @@
     next.focus();
   });
 
-  // Positions appear one by one as you scroll to them
+  // Positions and cards appear one by one as you scroll to them
   if ('IntersectionObserver' in window) {
     const seen = new IntersectionObserver(entries => {
       for (const e of entries) if (e.isIntersecting) {
@@ -74,7 +74,7 @@
         seen.unobserve(e.target);
       }
     }, { rootMargin: '0px 0px -12% 0px' });
-    for (const li of document.querySelectorAll('.line > li')) {
+    for (const li of document.querySelectorAll('.line > li, .pop')) {
       li.classList.add('wait');
       seen.observe(li);
     }

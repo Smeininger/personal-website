@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Samantha Meininger</title>
-<meta name="claude:search" content="Personal professional website and online resume for a UNC Chapel Hill student. Tabs open About, Leadership, Academics and Interests, contact details sit in a footer, and positions appear along a timeline while scrolling. Sky blue, with a profile photo and an illustration of the Old Well.">
+<meta name="claude:search" content="Personal professional website and online resume for a UNC Chapel Hill student. Tabs open About, Leadership, Academics and Other ventures, contact details sit in a footer, and positions appear along a timeline while scrolling. Sky blue, navy and coral with an argyle pattern, photos and illustrations.">
 <meta name="description" content="Samantha Meininger studies economics and information science at UNC Chapel Hill and is the founder of SGM Tutoring.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -20,7 +20,7 @@
     <a role="tab" id="tab-about" aria-controls="about" href="#about">About</a>
     <a role="tab" id="tab-leadership" aria-controls="leadership" href="#leadership">Leadership</a>
     <a role="tab" id="tab-academics" aria-controls="academics" href="#academics">Academics</a>
-    <a role="tab" id="tab-interests" aria-controls="interests" href="#interests">Interests</a>
+    <a role="tab" id="tab-ventures" aria-controls="ventures" href="#ventures">Other ventures</a>
   </nav>
 </header>
 
@@ -37,7 +37,7 @@
       </div>
     </div>
     <!-- Profile picture: replace assets/headshot.jpg to change it -->
-    <img class="photo" src="assets/headshot.jpg" width="1134" height="1387" alt="Samantha Meininger">
+    <div class="shot"><img class="photo" src="assets/headshot.jpg" width="1134" height="1387" alt="Samantha Meininger"></div>
   </div>
 
   <div class="band facts">
@@ -51,11 +51,12 @@
   </div>
 
   <!-- To add a position, copy one <li> block -->
-  <div class="band" id="experience">
+  <div class="band tint" id="experience">
     <div class="wrap split">
-      <h2 class="title">Experience</h2>
+      <div class="side"><h2 class="title">Experience</h2><p>Where I’ve been building, teaching, and leading.</p></div>
       <ol class="line">
         <li>
+          <p class="fig"><b>10</b>slide decks built</p>
           <p class="when">December 2026 to present</p>
           <h3>Director of Education</h3><p class="org">TAMID Group, UNC Chapter</p>
           <ul>
@@ -65,6 +66,7 @@
           </ul>
         </li>
         <li>
+          <p class="fig"><b>AI</b>tools put to work</p>
           <p class="when">October 2026 to present</p>
           <h3>Accounting and Business Automation Assistant</h3><p class="org">New England Gift Associates, remote</p>
           <ul>
@@ -73,6 +75,7 @@
           </ul>
         </li>
         <li>
+          <p class="fig"><b>32</b>students</p>
           <p class="when">September 2022 to present</p>
           <h3>Founder and CEO</h3><p class="org"><a href="https://sgmtutoring.net/home-page">SGM Tutoring</a></p>
           <ul>
@@ -81,6 +84,7 @@
           </ul>
         </li>
         <li>
+          <p class="fig"><b>1 of 10</b>chosen nationwide</p>
           <p class="when">October 2024 to present</p>
           <h3>Student Ambassador</h3><p class="org">Entry-preneur High School Business Board, remote</p>
           <ul>
@@ -89,6 +93,7 @@
           </ul>
         </li>
         <li>
+          <p class="fig"><b>2</b>summers</p>
           <p class="when">Summers 2025 and 2026</p>
           <h3>Camp Counselor</h3><p class="org">Camp Kweebec, Schwenksville, PA</p>
           <ul>
@@ -100,7 +105,7 @@
     </div>
   </div>
 
-  <div class="band tint">
+  <div class="band sky argyle">
     <div class="wrap two">
       <div>
         <h2>Education</h2>
@@ -119,45 +124,51 @@
 
 <!-- LEADERSHIP -->
 <section id="leadership" role="tabpanel" aria-labelledby="tab-leadership">
-  <div class="band">
+  <div class="mast navy argyle">
     <div class="wrap">
       <h2 class="title">Leadership</h2>
       <p class="lead">Strong leadership is about listening, collaborating, and helping others contribute.</p>
     </div>
-    <div class="wrap split story">
-      <div><h2>Best Buddies</h2><p class="when">President, Needham Chapter<br>Involved October 2022 to June 2026</p></div>
-      <div class="text">
-        <p>Best Buddies is an international nonprofit that brings together students with and without intellectual and developmental disabilities. As president, I worked with a team of officers, members, advisors, and administrators to make our school more inclusive. Together, we:</p>
-        <ul class="dots">
-          <li>Grew the chapter from about 60 members to more than 150</li>
-          <li>Created a Junior Officer Program that mentored seven underclassmen</li>
-          <li>Started an annual Inclusive Sports Night with 300+ participants</li>
-          <li>Raised over $15k for club events and Special Education classroom renovations</li>
-          <li>Partnered with four other Massachusetts high school chapters</li>
-          <li>Were named 2025 Massachusetts Best Buddies Most Outstanding Chapter of the Year</li>
-        </ul>
-        <figure>
-          <video controls playsinline preload="none" width="852" height="480" poster="assets/best-buddies-friendship.jpg" src="assets/best-buddies-friendship.mp4"></video>
-          <figcaption>A short video highlighting one of our buddy pairs, Vanessa and Sarah</figcaption>
-        </figure>
-      </div>
-    </div>
-    <div class="wrap split story">
-      <div><h2>The Wall of Inclusion</h2></div>
-      <div class="text">
-        <p>Our officers worked with faculty and administrators to build a permanent wall in the school lobby that celebrates friendships and the spirit of inclusion. What matters most to me is that it stays after our class graduates and encourages future students to keep building that culture.</p>
-      </div>
-    </div>
-    <div class="wrap split story">
-      <div><h2>SGM Tutoring</h2><p class="when">Founder and CEO<br>September 2022 to present</p></div>
-      <div class="text">
-        <p>I started SGM Tutoring as a small peer tutoring project and grew it to five tutors serving 32 students. I managed recruitment, scheduling, marketing, and the website, and learned that entrepreneurship is as much about collaboration, adaptability, and problem solving as it is about the original idea.</p>
-        <p><a href="https://sgmtutoring.net/home-page">Visit sgmtutoring.net</a></p>
-      </div>
-    </div>
   </div>
 
   <div class="band">
+    <div class="wrap duo">
+      <div class="text">
+        <h2>Best Buddies</h2>
+        <p class="when">President, Needham Chapter. Involved October 2022 to June 2026</p>
+        <p>Best Buddies is an international nonprofit that brings together students with and without intellectual and developmental disabilities. As president, I worked with a team of officers, members, advisors, and administrators to make our school more inclusive.</p>
+        <p class="award">2025 Massachusetts Best Buddies Most Outstanding Chapter of the Year</p>
+      </div>
+      <figure>
+          <video controls playsinline preload="none" width="852" height="480" poster="assets/best-buddies-friendship.jpg" src="assets/best-buddies-friendship.mp4"></video>
+          <figcaption>A short video highlighting one of our buddy pairs, Vanessa and Sarah</figcaption>
+        </figure>
+    </div>
+    <div class="wrap">
+      <ul class="stats">
+        <li class="grow pop"><p>Members, from about 60 to more than 150</p><i style="width:40%">60</i><i class="full">150+</i></li>
+        <li class="pop"><b>300+</b><p>participants at the annual Inclusive Sports Night we started</p></li>
+        <li class="pop"><b>$15k+</b><p>raised for club events and Special Education classroom renovations</p></li>
+        <li class="pop"><b>7</b><p>underclassmen mentored through our new Junior Officer Program</p></li>
+        <li class="pop"><b>4</b><p>other Massachusetts high school chapters we partnered with</p></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="halves">
+    <div class="sky argyle">
+      <h2>The Wall of Inclusion</h2>
+      <p>Our officers worked with faculty and administrators to build a permanent wall in the school lobby that celebrates friendships and the spirit of inclusion. What matters most to me is that it stays after our class graduates and encourages future students to keep building that culture.</p>
+    </div>
+    <div class="coral">
+      <h2>SGM Tutoring</h2>
+      <p class="when">Founder and CEO, September 2022 to present</p>
+      <p>I started SGM Tutoring as a small peer tutoring project and grew it to five tutors serving 32 students. I managed recruitment, scheduling, marketing, and the website, and learned that entrepreneurship is as much about collaboration, adaptability, and problem solving as it is about the original idea.</p>
+      <p><a class="btn" href="https://sgmtutoring.net/home-page">Visit sgmtutoring.net</a></p>
+    </div>
+  </div>
+
+  <div class="band tint">
     <div class="wrap split">
       <h2 class="title long">Other high school experiences</h2>
       <ol class="line">
@@ -179,7 +190,7 @@
       </ol>
     </div>
   </div>
-  <div class="band tint">
+  <div class="band sky argyle">
     <div class="wrap split">
       <h2>At UNC</h2>
       <div class="text">
@@ -192,51 +203,104 @@
 
 <!-- ACADEMICS -->
 <section id="academics" role="tabpanel" aria-labelledby="tab-academics">
-  <div class="band">
+  <div class="mast sky argyle">
     <div class="wrap">
       <h2 class="title">Academics</h2>
       <p class="lead">I’m drawn to economics, problem solving, and understanding how people and systems make decisions.</p>
     </div>
-    <div class="wrap split story">
-      <h2>Fall 2026 courses</h2>
-      <ul class="courses">
-        <li><b>INLS 161</b><a href="https://ils.unc.edu/~bergr/courses/2026-7_fall/inls161-001/index.html">Tools for Information Literacy</a></li>
-        <li><b>MNGT 131</b>Social Relations in the Workforce</li>
-        <li><b>COMM 170</b>Rhetoric Public Issues</li>
-        <li><b>PUBH 101</b>Exploring Public Health Fields</li>
-        <li><b>IDST 101</b>College Thriving</li>
-        <li><b>IDST 111L</b>Data Literacy Lab</li>
+  </div>
+
+  <div class="feature">
+    <img src="assets/service-award.jpg" width="1700" height="969" alt="Samantha, in cap and gown, receiving the Service Award on stage at graduation">
+    <div class="navy">
+      <p class="when">2026</p>
+      <h2>Needham High School Service Award</h2>
+      <p>Given at graduation to a senior for “outstanding service, character, and leadership.”</p>
+      <p>I’m grateful for what I learned about service and building systems that support communities, and I carry those lessons with me.</p>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>More honors</h2>
+      <ul class="honors">
+        <li class="pop"><b>2026</b><h3>Biliteracy Achievement Award</h3><p>Language Opportunity Coalition</p></li>
+        <li class="pop"><b>2025–26</b><h3>Academic Excellence Award</h3><p>Massachusetts Association of School Superintendents</p><p><a href="https://www.youtube.com/watch?v=yVMXHBtmD5s">Watch my interview with the superintendent</a></p></li>
+        <li class="pop"><b>2025</b><h3>Smith College Book Award</h3><p>For academic achievement, leadership qualities, and civic engagement</p></li>
+        <li class="pop"><b>2025</b><h3>Most Outstanding Chapter of the Year</h3><p>Massachusetts Best Buddies, as chapter president</p></li>
       </ul>
     </div>
   </div>
+
   <div class="band tint">
     <div class="wrap">
-      <h2>Honors</h2>
-      <ul class="honors">
-        <li><b>2026</b><div><h3>Needham High School Service Award</h3><p>For “outstanding service, character, and leadership”</p></div></li>
-        <li><b>2026</b><div><h3>Biliteracy Achievement Award</h3><p>Language Opportunity Coalition</p></div></li>
-        <li><b>2025–26</b><div><h3>Academic Excellence Award</h3><p>Massachusetts Association of School Superintendents</p></div></li>
-        <li><b>2025</b><div><h3>Smith College Book Award</h3><p>For academic achievement, leadership qualities, and civic engagement</p></div></li>
-        <li><b>2025</b><div><h3>Most Outstanding Chapter of the Year</h3><p>Massachusetts Best Buddies, as chapter president</p></div></li>
+      <h2>Fall 2026 courses</h2>
+      <ul class="courses">
+        <li class="pop"><b>INLS 161</b><a href="https://ils.unc.edu/~bergr/courses/2026-7_fall/inls161-001/index.html">Tools for Information Literacy</a></li>
+        <li class="pop"><b>MNGT 131</b>Social Relations in the Workforce</li>
+        <li class="pop"><b>COMM 170</b>Rhetoric Public Issues</li>
+        <li class="pop"><b>PUBH 101</b>Exploring Public Health Fields</li>
+        <li class="pop"><b>IDST 101</b>College Thriving</li>
+        <li class="pop"><b>IDST 111L</b>Data Literacy Lab</li>
       </ul>
-      <p class="after"><a class="btn" href="https://www.youtube.com/watch?v=yVMXHBtmD5s">Watch my superintendent interview</a></p>
     </div>
   </div>
 </section>
 
-<!-- INTERESTS -->
-<section id="interests" role="tabpanel" aria-labelledby="tab-interests">
-  <div class="band">
+<!-- OTHER VENTURES -->
+<section id="ventures" role="tabpanel" aria-labelledby="tab-ventures">
+  <div class="mast coral argyle">
     <div class="wrap">
-      <h2 class="title">Interests</h2>
-      <ul class="tiles">
-        <li><h3>Dance</h3><p>I danced on my varsity team, where I learned the value of teamwork and built lasting friendships.</p></li>
-        <li><h3>Charcuterie boards</h3><p>I like experimenting with presentation, color, and arrangement for family gatherings and celebrations.</p></li>
-        <li><h3>Coffee shops</h3><p>I’m always looking for new local spots. My go-to order is an iced almond milk latte.</p></li>
-        <li><h3>Walking and exploring</h3><p>Chapel Hill has been a great place to discover new trails, neighborhoods, and outdoor spaces.</p></li>
-      </ul>
+      <h2 class="title">Other ventures</h2>
+      <p class="lead">What I’m up to outside of class and work.</p>
     </div>
   </div>
+  <ul class="ventures">
+    <li>
+      <svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="600" height="340" fill="#10283b"/><path d="M300 -40L520 300H80Z" fill="#24506f"/><path d="M300 -40L430 300H170Z" fill="#3f7ba3"/>
+        <path d="M0 0H120C110 90 80 190 0 270Z" fill="#ff9c86"/><path d="M0 0H60C58 90 40 170 0 220Z" fill="#e97a62"/><path d="M600 0H480C490 90 520 190 600 270Z" fill="#ff9c86"/><path d="M600 0H540C542 90 560 170 600 220Z" fill="#e97a62"/>
+        <rect y="290" width="600" height="50" fill="#0a1c2a"/><ellipse cx="300" cy="296" rx="190" ry="20" fill="#d6e9f5"/>
+        <path d="M280 212L303 225L277 228L294 248L268 243L278 267L256 253L257 280L240 259L232 284L224 259L207 280L208 253L186 267L196 243L170 248L187 228L161 225L184 212L161 199L187 196L170 176L196 181L186 157L208 171L207 144L224 165L232 140L240 165L257 144L256 171L278 157L268 181L294 176L277 196L303 199Z" fill="#7bafd4"/><path d="M267 216L284 228L264 228L275 244L256 238L262 257L246 245L244 265L234 248L226 266L222 246L208 260L211 241L193 249L202 231L182 233L197 220L178 215L197 208L180 196L200 196L189 180L208 186L202 167L218 179L220 159L230 176L238 158L242 178L256 164L253 183L271 175L262 193L282 191L267 204L286 209Z" fill="#d6e9f5"/><path d="M254 217L263 226L251 224L257 236L245 230L247 242L238 234L236 246L231 234L224 245L223 233L213 240L216 228L205 232L212 222L199 222L210 214L198 210L210 207L201 198L213 200L207 188L219 194L217 182L226 190L228 178L233 190L240 179L241 191L251 184L248 196L259 192L252 202L265 202L254 210L266 214Z" fill="#7bafd4"/><path d="M420 188L443 201L417 204L434 224L408 219L418 243L396 229L397 256L380 235L372 260L364 235L347 256L348 229L326 243L336 219L310 224L327 204L301 201L324 188L301 175L327 172L310 152L336 157L326 133L348 147L347 120L364 141L372 116L380 141L397 120L396 147L418 133L408 157L434 152L417 172L443 175Z" fill="#fff"/><path d="M407 192L424 204L404 204L415 220L396 214L402 233L386 221L384 241L374 224L366 242L362 222L348 236L351 217L333 225L342 207L322 209L337 196L318 191L337 184L320 172L340 172L329 156L348 162L342 143L358 155L360 135L370 152L378 134L382 154L396 140L393 159L411 151L402 169L422 167L407 180L426 185Z" fill="#ffd1c4"/><path d="M394 193L403 202L391 200L397 212L385 206L387 218L378 210L376 222L371 210L364 221L363 209L353 216L356 204L345 208L352 198L339 198L350 190L338 186L350 183L341 174L353 176L347 164L359 170L357 158L366 166L368 154L373 166L380 155L381 167L391 160L388 172L399 168L392 178L405 178L394 186L406 190Z" fill="#fff"/>
+      </svg>
+      <div><h3>Dance</h3><p>I danced on my varsity team, where I learned the value of teamwork and built lasting friendships.</p></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="600" height="340" fill="#e4f0f8"/><ellipse cx="308" cy="186" rx="212" ry="142" fill="#b9d0e0"/>
+        <rect x="488" y="146" width="100" height="44" rx="22" fill="#b9774a"/><circle cx="564" cy="168" r="9" fill="#e4f0f8"/><ellipse cx="300" cy="170" rx="212" ry="142" fill="#b9774a"/><ellipse cx="300" cy="164" rx="204" ry="134" fill="#d79a68"/>
+        <path d="M140 178L236 110 262 190Z" fill="#ffe08a"/><path d="M140 178L262 190V212L140 200Z" fill="#f2c14e"/><circle cx="212" cy="152" r="8" fill="#f2c14e"/><circle cx="234" cy="170" r="6" fill="#f2c14e"/>
+        <g fill="#c94f4f"><circle cx="300" cy="78" r="24"/><circle cx="336" cy="84" r="24"/><circle cx="370" cy="98" r="24"/><circle cx="400" cy="118" r="24"/></g>
+        <g fill="#eba09a"><circle cx="294" cy="72" r="5"/><circle cx="308" cy="86" r="4"/><circle cx="332" cy="78" r="5"/><circle cx="345" cy="92" r="4"/><circle cx="366" cy="92" r="5"/><circle cx="378" cy="106" r="4"/><circle cx="396" cy="112" r="5"/><circle cx="408" cy="126" r="4"/></g>
+        <g fill="#6b4a8a"><circle cx="386" cy="176" r="16"/><circle cx="414" cy="180" r="16"/><circle cx="442" cy="178" r="16"/><circle cx="398" cy="202" r="16"/><circle cx="426" cy="205" r="16"/><circle cx="410" cy="228" r="16"/></g>
+        <g fill="#a98bc4"><circle cx="381" cy="170" r="4"/><circle cx="409" cy="174" r="4"/><circle cx="437" cy="172" r="4"/><circle cx="393" cy="196" r="4"/><circle cx="421" cy="199" r="4"/><circle cx="405" cy="222" r="4"/></g>
+        <g fill="#f6dfb4" stroke="#cf9f5e" stroke-width="3"><rect x="196" y="216" width="50" height="50" rx="8" transform="rotate(-14 221 241)"/><rect x="236" y="224" width="50" height="50" rx="8" transform="rotate(-4 261 249)"/><rect x="278" y="226" width="50" height="50" rx="8" transform="rotate(8 303 251)"/></g>
+        <circle cx="314" cy="164" r="34" fill="#fff"/><circle cx="314" cy="164" r="25" fill="#e0a22e"/><path d="M314 164L356 124" stroke="#8a5a33" stroke-width="7" stroke-linecap="round"/>
+        <g fill="#6f9a5a"><path d="M250 92C230 84 222 66 226 52 246 56 256 72 250 92Z"/><path d="M252 92C254 70 268 58 282 58 282 76 270 90 252 92Z"/></g>
+      </svg>
+      <div><h3>Charcuterie boards</h3><p>I like experimenting with presentation, color, and arrangement for family gatherings and celebrations.</p></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="600" height="340" fill="#7bafd4"/><circle cx="300" cy="170" r="150" fill="#a5cbe5"/><rect y="288" width="600" height="52" fill="#fff"/><path d="M230 296H410L470 308H250Z" fill="#c4d9e6"/>
+        <path d="M330 20L312 250" stroke="#ff8c73" stroke-width="11" stroke-linecap="round"/>
+        <path d="M232 70H368L350 296H250Z" fill="#fff" opacity=".55"/><path d="M237 112H363L357 190H243Z" fill="#f3e3cf"/><path d="M241 170C270 190 320 160 359 184L350 290H250Z" fill="#b98056"/><path d="M247 236C280 252 320 226 354 244L350 290H250Z" fill="#7d4d2c"/>
+        <g fill="#fff" opacity=".7"><rect x="252" y="102" width="38" height="38" rx="7" transform="rotate(-12 271 121)"/><rect x="300" y="108" width="38" height="38" rx="7" transform="rotate(14 319 127)"/><rect x="272" y="146" width="36" height="36" rx="7" transform="rotate(8 290 164)"/></g>
+        <path d="M250 82L262 280" stroke="#fff" stroke-width="7" opacity=".6" stroke-linecap="round"/><path d="M226 64H374V76H226Z" fill="#fff"/>
+        <g fill="#5b3a22"><ellipse cx="452" cy="286" rx="17" ry="11" transform="rotate(-20 452 286)"/><ellipse cx="492" cy="296" rx="17" ry="11" transform="rotate(15 492 296)"/><ellipse cx="140" cy="294" rx="17" ry="11" transform="rotate(24 140 294)"/></g>
+      </svg>
+      <div><h3>Coffee shops</h3><p>I’m always looking for new local spots. My go-to order is an iced almond milk latte.</p></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="600" height="340" fill="#ffd9cd"/><circle cx="424" cy="104" r="46" fill="#ff9c86"/>
+        <path d="M0 190C90 120 170 170 240 140S400 120 470 160 560 140 600 150V340H0Z" fill="#a9cbdf"/><path d="M0 230C120 170 220 220 320 200S500 180 600 220V340H0Z" fill="#5b9a8f"/><path d="M0 270C140 226 260 262 380 244S540 240 600 258V340H0Z" fill="#39766f"/>
+        <path d="M196 340C230 300 350 300 330 268 316 246 268 240 300 212 312 202 330 202 336 202 330 214 320 224 346 238 396 262 390 300 340 340Z" fill="#f6dfb4"/>
+        <g fill="#24564f"><path d="M88 276L132 140 176 276Z"/><path d="M40 292L78 176 116 292Z"/><path d="M462 268L500 150 538 268Z"/><path d="M512 288L556 160 600 288Z"/></g><g fill="#183f3a"><path d="M132 140L176 276H132Z"/><path d="M78 176L116 292H78Z"/><path d="M500 150L538 268H500Z"/><path d="M556 160L600 288H556Z"/></g>
+      </svg>
+      <div><h3>Walking and exploring</h3><p>Chapel Hill has been a great place to discover new trails, neighborhoods, and outdoor spaces.</p></div>
+    </li>
+  </ul>
 </section>
 </main>
 
@@ -292,6 +356,6 @@
       <path d="M168 440H472V454H168Z" fill="#fff"/><path d="M152 454H488V468H152Z" fill="#e3edf4"/><path d="M136 468H504V484H136Z" fill="#bdd2e0"/>
     </svg>
 </footer>
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>
