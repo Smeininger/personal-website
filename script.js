@@ -1,70 +1,62 @@
 {
-  // Tabs: each one has its own address, such as /#leadership
-  const tabs = [...document.querySelectorAll('[role=tab]')];
-  const panels = [...document.querySelectorAll('[role=tabpanel]')];
-
+  // The menu glides to each part of the page
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  const SCROLL_TIME = 1100; // milliseconds: raise it for a slower scroll
+  const SHORT_SCROLL = 1200; // milliseconds: raise these for a slower scroll
+  const LONG_SCROLL = 2200;
 
-  // Glide to a spot on the page, easing in and out
   let glide = 0;
-  function scrollToY(y) {
-    cancelAnimationFrame(glide);
-    const from = window.scrollY;
-    const to = Math.max(0, Math.min(y, document.documentElement.scrollHeight - innerHeight));
-    if (calm.matches || Math.abs(to - from) < 2) return window.scrollTo(0, to);
+  const stop = () => { cancelAnimationFrame(glide); };
+  const topOf = el => el.getBoundingClientRect().top + scrollY - parseFloat(getComputedStyle(el).scrollMarginTop);
+
+  function glideTo(el) {
+    stop();
+    const goal = () => Math.max(0, Math.min(topOf(el), document.documentElement.scrollHeight - innerHeight));
+    const from = scrollY;
+    if (calm.matches) return scrollTo(0, goal());
+    const time = Math.min(LONG_SCROLL, SHORT_SCROLL + Math.abs(goal() - from) / 5);
     let start;
     const step = now => {
       start ??= now;
-      const t = Math.min((now - start) / SCROLL_TIME, 1);
+      const t = Math.min((now - start) / time, 1);
       const eased = t < .5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2;
-      window.scrollTo(0, from + (to - from) * eased);
+      scrollTo(0, from + (goal() - from) * eased);
       if (t < 1) glide = requestAnimationFrame(step);
     };
     glide = requestAnimationFrame(step);
   }
   // Let go as soon as the visitor scrolls on their own
   for (const type of ['wheel', 'touchstart', 'keydown', 'pointerdown']) {
-    window.addEventListener(type, () => cancelAnimationFrame(glide), { passive: true });
-  }
-
-  function show(smooth) {
-    // An address can also point inside a tab, such as /#experience
-    const target = document.getElementById(location.hash.slice(1));
-    const open = target && panels.find(p => p.classList.contains('on'));
-    const panel = target?.closest('[role=tabpanel]') || open || panels[0];
-    const changed = !panel.classList.contains('on');
-    for (const p of panels) p.classList.toggle('on', p === panel);
-    for (const tab of tabs) {
-      const on = tab.hash === '#' + panel.id;
-      tab.setAttribute('aria-selected', on);
-      tab.tabIndex = on ? 0 : -1;
-    }
-    // A new tab starts at its top and fades in; the same tab glides
-    if (changed) window.scrollTo(0, 0);
-    const y = target && target !== panel
-      ? target.getBoundingClientRect().top + window.scrollY - parseFloat(getComputedStyle(target).scrollMarginTop)
-      : 0;
-    if (smooth === true) scrollToY(y);
-    else { cancelAnimationFrame(glide); window.scrollTo(0, y); }
+    addEventListener(type, stop, { passive: true });
   }
 
   document.addEventListener('click', e => {
     const link = e.target.closest('a[href^="#"]');
-    if (!link || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    const target = link && document.getElementById(link.hash.slice(1));
+    if (!target || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     if (link.hash !== location.hash) history.pushState(null, '', link.hash);
-    show(true);
+    glideTo(target);
   });
 
-  document.querySelector('[role=tablist]').addEventListener('keydown', e => {
-    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-    if (!step) return;
-    e.preventDefault();
-    const next = tabs[(tabs.indexOf(document.activeElement) + step + tabs.length) % tabs.length];
-    next.click();
-    next.focus();
-  });
+  // Underline the part of the page you are in
+  const nav = document.querySelector('nav');
+  const links = [...nav.children];
+  const parts = links.map(a => document.getElementById(a.hash.slice(1)));
+  let current;
+  function mark() {
+    const line = scrollY + innerHeight * .35;
+    let i = 0;
+    parts.forEach((part, k) => { if (topOf(part) <= line) i = k; });
+    if (scrollY + innerHeight > document.documentElement.scrollHeight - 5) i = parts.length - 1;
+    if (links[i] === current) return;
+    current?.removeAttribute('aria-current');
+    current = links[i];
+    current.setAttribute('aria-current', 'true');
+    nav.scrollTo({ left: current.offsetLeft - nav.offsetLeft - 60, behavior: calm.matches ? 'auto' : 'smooth' });
+  }
+  addEventListener('scroll', mark, { passive: true });
+  addEventListener('resize', mark);
+  mark();
 
   // Positions and cards appear one by one as you scroll to them
   if ('IntersectionObserver' in window) {
@@ -73,13 +65,10 @@
         e.target.classList.remove('wait');
         seen.unobserve(e.target);
       }
-    }, { rootMargin: '0px 0px -12% 0px' });
-    for (const li of document.querySelectorAll('.line > li, .pop')) {
-      li.classList.add('wait');
-      seen.observe(li);
+    }, { rootMargin: '0px 0px -8% 0px' });
+    for (const el of document.querySelectorAll('.line > li, .pop')) {
+      el.classList.add('wait');
+      seen.observe(el);
     }
   }
-
-  window.addEventListener('hashchange', () => show());
-  show();
 }
