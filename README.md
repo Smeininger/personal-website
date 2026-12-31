@@ -6,3 +6,4 @@ Samantha Meininger's personal website. Plain HTML, CSS and JavaScript, with no b
 - `styles.css`: colors, fonts and layout.
 - `script.js`: the tabs, and the positions that appear as you scroll.
 - `assets/Samantha-Meininger-Resume.pdf`: the file behind the Download resume button. Replace it, keeping the same name, to update the resume.
+- `assets/headshot.jpg`: the profile picture. Replace it, keeping the same name, to change it.
