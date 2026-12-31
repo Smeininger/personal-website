@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Samantha Meininger</title>
-<meta name="claude:search" content="Personal professional website and online resume for a UNC Chapel Hill student. Tabs open About, Experience, Leadership, Honors and Contact, and positions scroll sideways as cards. Sky blue with an illustration of the Old Well.">
+<meta name="claude:search" content="Personal professional website and online resume for a UNC Chapel Hill student. Tabs open About, Leadership, Honors and Contact, and positions appear along a timeline while scrolling. Sky blue with an illustration of the Old Well.">
 <meta name="description" content="Samantha Meininger studies economics and information science at UNC Chapel Hill and is the founder of SGM Tutoring.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +18,6 @@
   <a class="name" href="#about">Samantha Meininger</a>
   <nav role="tablist" aria-label="Sections">
     <a role="tab" id="tab-about" aria-controls="about" href="#about">About</a>
-    <a role="tab" id="tab-experience" aria-controls="experience" href="#experience">Experience</a>
     <a role="tab" id="tab-leadership" aria-controls="leadership" href="#leadership">Leadership</a>
     <a role="tab" id="tab-honors" aria-controls="honors" href="#honors">Honors</a>
     <a role="tab" id="tab-contact" aria-controls="contact" href="#contact">Contact</a>
@@ -89,30 +88,11 @@
     </div>
   </div>
 
-  <div class="band">
-    <div class="wrap two">
-      <div>
-        <h2>Education</h2>
-        <h3>University of North Carolina at Chapel Hill</h3>
-        <p>Intended majors in Economics and Information Science<br>GPA 4.0, expected graduation 2030</p>
-      </div>
-      <div>
-        <h2>Skills</h2>
-        <ul class="skills">
-          <li>AI workflow automation</li><li>Accounting and financial recordkeeping</li><li>Curriculum design</li><li>Website design</li><li>Social media management</li><li>Canva</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE: to add a position, copy one <li> block -->
-<section id="experience" role="tabpanel" aria-labelledby="tab-experience">
-  <div class="band">
-    <div class="wrap">
-      <div class="head"><h2 class="title">Experience</h2>
-        <div class="arrows" data-for="jobs"><button type="button" aria-label="Previous position">&larr;</button><button type="button" aria-label="Next position">&rarr;</button></div></div>
-      <ul class="rail" id="jobs" tabindex="0" aria-label="Positions, scroll sideways for more">
+  <!-- To add a position, copy one <li> block -->
+  <div class="band" id="experience">
+    <div class="wrap split">
+      <h2 class="title">Experience</h2>
+      <ol class="line">
         <li>
           <p class="when">December 2026 to present</p>
           <h3>Director of Education</h3><p class="org">TAMID Group, UNC Chapter</p>
@@ -154,8 +134,23 @@
             <li>Fostered an inclusive environment that built confidence, independence, and friendships</li>
           </ul>
         </li>
-      </ul>
-      <p class="after"><a class="btn" href="assets/Samantha-Meininger-Resume.pdf" download>Download resume</a></p>
+      </ol>
+    </div>
+  </div>
+
+  <div class="band tint">
+    <div class="wrap two">
+      <div>
+        <h2>Education</h2>
+        <h3>University of North Carolina at Chapel Hill</h3>
+        <p>Intended majors in Economics and Information Science<br>GPA 4.0, expected graduation 2030</p>
+      </div>
+      <div>
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>AI workflow automation</li><li>Accounting and financial recordkeeping</li><li>Curriculum design</li><li>Website design</li><li>Social media management</li><li>Canva</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -163,10 +158,9 @@
 <!-- LEADERSHIP -->
 <section id="leadership" role="tabpanel" aria-labelledby="tab-leadership">
   <div class="band">
-    <div class="wrap">
-      <div class="head"><h2 class="title">Leadership</h2>
-        <div class="arrows" data-for="roles"><button type="button" aria-label="Previous role">&larr;</button><button type="button" aria-label="Next role">&rarr;</button></div></div>
-      <ul class="rail" id="roles" tabindex="0" aria-label="Leadership roles, scroll sideways for more">
+    <div class="wrap split">
+      <h2 class="title">Leadership</h2>
+      <ol class="line">
         <li>
           <p class="when">October 2022 to June 2026</p>
           <h3>President</h3><p class="org">Best Buddies, Needham Chapter</p>
@@ -192,7 +186,7 @@
           <h3>Junior Varsity Captain, Varsity Member</h3><p class="org">Needham Dance Team</p>
           <ul><li>Mentored younger dancers and led team-building</li><li>Organized clinics for 50+ community children</li></ul>
         </li>
-      </ul>
+      </ol>
     </div>
   </div>
   <div class="band tint">

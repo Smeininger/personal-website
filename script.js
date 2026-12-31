@@ -1,20 +1,20 @@
 {
-  // Tabs: each one has its own address, such as /#experience
+  // Tabs: each one has its own address, such as /#leadership
   const tabs = [...document.querySelectorAll('[role=tab]')];
-  const names = tabs.map(t => t.hash.slice(1));
+  const panels = [...document.querySelectorAll('[role=tabpanel]')];
 
   function show() {
-    const wanted = location.hash.slice(1);
-    const name = names.includes(wanted) ? wanted : names[0];
+    // An address can also point inside a tab, such as /#experience
+    const target = document.getElementById(location.hash.slice(1));
+    const panel = target?.closest('[role=tabpanel]') || panels[0];
+    for (const p of panels) p.classList.toggle('on', p === panel);
     for (const tab of tabs) {
-      const on = tab.hash === '#' + name;
+      const on = tab.hash === '#' + panel.id;
       tab.setAttribute('aria-selected', on);
       tab.tabIndex = on ? 0 : -1;
-      document.getElementById(tab.hash.slice(1)).classList.toggle('on', on);
-      if (on) tab.parentElement.scrollLeft = tab.offsetLeft - tab.parentElement.offsetLeft - 40;
     }
-    window.scrollTo(0, 0);
-    updates.forEach(update => update());
+    if (target && target !== panel) target.scrollIntoView();
+    else window.scrollTo(0, 0);
   }
 
   document.querySelector('[role=tablist]').addEventListener('keydown', e => {
@@ -26,22 +26,19 @@
     next.focus();
   });
 
-  // Scrolling positions: swipe, scroll, or use the arrow buttons
-  const smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
-  const updates = [...document.querySelectorAll('.arrows')].map(box => {
-    const rail = document.getElementById(box.dataset.for);
-    const [prev, next] = box.children;
-    const move = dir => rail.scrollBy({ left: dir * (rail.firstElementChild.offsetWidth + 20), behavior: smooth });
-    prev.onclick = () => move(-1);
-    next.onclick = () => move(1);
-    const update = () => {
-      prev.disabled = rail.scrollLeft < 5;
-      next.disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 5;
-    };
-    rail.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', update);
-    return update;
-  });
+  // Positions appear one by one as you scroll to them
+  if ('IntersectionObserver' in window) {
+    const seen = new IntersectionObserver(entries => {
+      for (const e of entries) if (e.isIntersecting) {
+        e.target.classList.remove('wait');
+        seen.unobserve(e.target);
+      }
+    }, { rootMargin: '0px 0px -12% 0px' });
+    for (const li of document.querySelectorAll('.line > li')) {
+      li.classList.add('wait');
+      seen.observe(li);
+    }
+  }
 
   window.addEventListener('hashchange', show);
   show();
