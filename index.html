@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Samantha Meininger</title>
-<meta name="claude:search" content="Personal professional website and online resume for a UNC Chapel Hill student. Tabs open About, Leadership, Academics, Interests and Contact, and positions appear along a timeline while scrolling. Sky blue, with a profile photo and an illustration of the Old Well.">
+<meta name="claude:search" content="Personal professional website and online resume for a UNC Chapel Hill student. Tabs open About, Leadership, Academics and Interests, contact details sit in a footer, and positions appear along a timeline while scrolling. Sky blue, with a profile photo and an illustration of the Old Well.">
 <meta name="description" content="Samantha Meininger studies economics and information science at UNC Chapel Hill and is the founder of SGM Tutoring.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -21,7 +21,6 @@
     <a role="tab" id="tab-leadership" aria-controls="leadership" href="#leadership">Leadership</a>
     <a role="tab" id="tab-academics" aria-controls="academics" href="#academics">Academics</a>
     <a role="tab" id="tab-interests" aria-controls="interests" href="#interests">Interests</a>
-    <a role="tab" id="tab-contact" aria-controls="contact" href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -239,20 +238,20 @@
     </div>
   </div>
 </section>
+</main>
 
-<!-- CONTACT -->
-<section id="contact" role="tabpanel" aria-labelledby="tab-contact">
-  <div class="hero">
-    <div class="intro">
-      <h2 class="title">Contact</h2>
-      <p>Send me a message or connect on LinkedIn. I’m based in Chapel Hill, NC and Needham, MA.</p>
-      <div class="actions">
-        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdGdhZVgYxo-HO6v8nvMcda-H-Tpsjw4alPv8wUR2G7K0xY8g/viewform">Send me a message</a>
-        <a class="btn quiet" href="https://www.linkedin.com/in/samantha-meininger-b05744385/">Connect on LinkedIn</a>
-        <a class="btn quiet" href="assets/Samantha-Meininger-Resume.pdf" download>Download resume</a>
-      </div>
+<!-- FOOTER: shows under every tab -->
+<footer id="contact">
+  <div class="touch">
+    <h2>Get in touch</h2>
+    <p>Send me a message or connect on LinkedIn. I’m based in Chapel Hill, NC and Needham, MA.</p>
+    <div class="actions">
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdGdhZVgYxo-HO6v8nvMcda-H-Tpsjw4alPv8wUR2G7K0xY8g/viewform">Send me a message</a>
+      <a class="btn quiet" href="https://www.linkedin.com/in/samantha-meininger-b05744385/">LinkedIn</a>
+      <a class="btn quiet" href="assets/Samantha-Meininger-Resume.pdf" download>Download resume</a>
     </div>
-    <svg class="well" viewBox="0 0 640 560" role="img" aria-label="Illustration of the Old Well at UNC Chapel Hill" preserveAspectRatio="xMidYMax slice">
+  </div>
+    <svg class="well" viewBox="0 0 640 560" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
       <defs>
         <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7bafd4"/><stop offset="1" stop-color="#d6e9f5"/></linearGradient>
         <linearGradient id="dome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4f9fc"/><stop offset="1" stop-color="#9dbdd3"/></linearGradient>
@@ -292,11 +291,7 @@
       <!-- steps -->
       <path d="M168 440H472V454H168Z" fill="#fff"/><path d="M152 454H488V468H152Z" fill="#e3edf4"/><path d="M136 468H504V484H136Z" fill="#bdd2e0"/>
     </svg>
-  </div>
-</section>
-</main>
-
-<footer><div class="wrap"><span>Samantha Meininger</span><a href="https://www.linkedin.com/in/samantha-meininger-b05744385/">LinkedIn</a><a href="https://sgmtutoring.net/home-page">SGM Tutoring</a></div></footer>
-<script src="script.js?v=2"></script>
+</footer>
+<script src="script.js?v=3"></script>
 </body>
 </html>

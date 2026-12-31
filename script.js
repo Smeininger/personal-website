@@ -31,7 +31,8 @@
   function show(smooth) {
     // An address can also point inside a tab, such as /#experience
     const target = document.getElementById(location.hash.slice(1));
-    const panel = target?.closest('[role=tabpanel]') || panels[0];
+    const open = target && panels.find(p => p.classList.contains('on'));
+    const panel = target?.closest('[role=tabpanel]') || open || panels[0];
     const changed = !panel.classList.contains('on');
     for (const p of panels) p.classList.toggle('on', p === panel);
     for (const tab of tabs) {
