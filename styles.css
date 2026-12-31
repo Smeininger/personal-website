@@ -126,7 +126,7 @@ figcaption{margin-top:10px;font-size:15px}
 .honors li:nth-child(even){border-color:var(--coral)}
 .honors b{font:400 26px/1.2 "Young Serif",Georgia,serif;color:var(--deep);display:block;margin-bottom:12px}
 .honors p{margin-top:8px;font-size:16px}
-.courses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.courses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
 .courses li{background:#fff;border-radius:10px;padding:24px}
 .courses b{display:block;font:400 28px/1.1 "Young Serif",Georgia,serif;color:var(--deep);margin-bottom:8px}
 
