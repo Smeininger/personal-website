@@ -3,7 +3,9 @@
 html{height:100%}
 body{margin:0;min-height:100%;display:flex;flex-direction:column;background:#fff;color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 main{flex:1}
-section,#experience{scroll-margin-top:58px}
+section{scroll-margin-top:200px}
+#experience{scroll-margin-top:58px}
+.js section:not(.on){display:none}
 h1,h2,h3,p,ul,dl,dd{margin:0}
 ul{padding:0;list-style:none}
 h1,h2.title{font:400 clamp(36px,5vw,56px)/1.05 "Young Serif",Georgia,serif;text-wrap:balance}
@@ -66,6 +68,8 @@ nav a[aria-current]{border-color:var(--blue);color:var(--deep)}
 .line li li+li{margin-top:7px}
 .line li li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--deep)}
 @media(prefers-reduced-motion:no-preference){
+  .js section.on{animation:arrive .7s ease-out}
+  @keyframes arrive{from{opacity:0;transform:translateY(18px)}}
   .btn,nav a{transition:background-color .25s,border-color .25s,color .25s}
   .js .wait{opacity:0;transform:translateY(36px)}
   .js .line>li,.js .pop{transition:opacity .6s,transform .6s}
@@ -90,6 +94,34 @@ figcaption{margin-top:10px;font-size:15px}
 .sky .when,.light .when{color:var(--ink)}
 .mast{padding:clamp(48px,7vw,96px) var(--gap)}
 .mast .title{font-size:clamp(44px,7vw,84px)}
+
+.ico{flex:none;display:grid;place-items:center;width:72px;height:72px;border-radius:14px;background:var(--ink)}
+.ico svg{width:36px;fill:none;stroke:var(--light);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.meta{display:block;font-weight:600;font-size:15px;color:var(--deep)}
+.now{background:var(--ink);color:#fff;border-radius:16px;overflow:hidden}
+.now>h3{font:400 clamp(28px,3.6vw,40px)/1.1 "Young Serif",Georgia,serif;padding:28px 40px;background:#173a54}
+.now-in{display:flex;gap:30px;padding:36px 40px 42px}
+.now .ico{width:92px;height:92px;background:var(--blue)}
+.now .ico svg{width:48px;stroke:var(--ink)}
+.now .meta{color:var(--light)}
+.now h4{font:400 clamp(30px,4.4vw,52px)/1.08 "Young Serif",Georgia,serif;margin:6px 0 12px}
+.now-in p{max-width:36em}
+.now ul{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.now li{background:#173a54;border-radius:8px;padding:12px 20px;font-weight:600;font-size:15px}
+.now b{display:block;font:400 32px/1.1 "Young Serif",Georgia,serif;color:var(--light)}
+.group{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:52px;padding-bottom:12px;border-bottom:4px solid var(--blue)}
+.group h3{font:400 32px/1.1 "Young Serif",Georgia,serif}
+.proj{border-bottom:1px solid #b9d0e0}
+.proj summary{display:flex;align-items:center;gap:22px;padding:24px 0;cursor:pointer;list-style:none}
+.proj summary::-webkit-details-marker{display:none}
+.what{flex:1}
+.what>span{display:block}
+.what .name2{font:400 26px/1.25 "Young Serif",Georgia,serif}
+.proj summary:hover .name2{color:var(--deep)}
+.open{flex:none;font-weight:600;display:flex;align-items:center;gap:10px}
+.open::before{content:"";width:28px;height:28px;border-radius:50%;background:var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 7l5 5-5 5'/%3E%3C/svg%3E") center/18px;transition:transform .25s}
+.proj[open] .open::before{transform:rotate(90deg)}
+.proj>:not(summary){margin:0 0 26px 94px}
 
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center}
 .duo figure{margin:0}
@@ -165,13 +197,24 @@ footer :focus-visible{outline-color:#fff}
   .wall img{height:auto}
 }
 @media(max-width:900px){
-  section,#experience{scroll-margin-top:84px}
+  #experience{scroll-margin-top:84px}
   .top{padding-right:0}
   .name{width:100%;padding:14px 0 2px}
   nav{width:100%;margin-left:-7px}
   nav a{padding:12px 7px 9px;font-size:15px}
 }
 @media(max-width:600px){
+  .now>h3{padding:22px}
+  .now-in{flex-direction:column;gap:18px;padding:24px 22px 28px}
+  .now .ico{width:72px;height:72px}
+  .now .ico svg{width:38px}
+  .now li{padding:10px 14px}
+  .proj summary{gap:14px;align-items:flex-start}
+  .proj .ico{width:50px;height:50px;border-radius:10px}
+  .proj .ico svg{width:26px}
+  .open{font-size:0;gap:0}
+  .what .name2{font-size:23px}
+  .proj>:not(summary){margin-left:64px}
   .skills{columns:2}
   .mast{background-size:150% 100%;background-position:0 0}
   .ventures,.honors,.courses{grid-template-columns:minmax(0,1fr)}

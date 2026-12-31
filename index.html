@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Samantha Meininger</title>
-<meta name="claude:search" content="Personal professional website and online resume for a UNC Chapel Hill student. One scrolling page; the menu glides to About, Experience, Leadership, Academics and Other Ventures, with contact details in the footer. Sky blue and navy with sweeping arcs, photos and illustrations.">
+<meta name="claude:search" content="Personal professional website and online resume for a UNC Chapel Hill student. The top menu opens About, Projects, Leadership, Academics and Other Ventures, with contact details in a footer on each. Sky blue and navy with sweeping arcs, photos and illustrations.">
 <meta name="description" content="Samantha Meininger studies economics and information science at UNC Chapel Hill and is the founder of SGM Tutoring.">
 <link rel="canonical" href="https://smeininger.github.io/personal-website/">
 <!-- Link preview, shown when the site is shared -->
@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -29,7 +29,7 @@
   <a class="name" href="#about">Samantha Meininger</a>
   <nav aria-label="Sections">
     <a href="#about">About</a>
-    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
     <a href="#leadership">Leadership</a>
     <a href="#academics">Academics</a>
     <a href="#ventures">Other Ventures</a>
@@ -123,6 +123,52 @@
       <ul class="skills">
         <li>AI workflow automation</li><li>Accounting and financial recordkeeping</li><li>Curriculum design</li><li>Website design</li><li>Social media management</li><li>Canva</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="mast light">
+    <div class="wrap">
+      <h2 class="title">Projects</h2>
+      <p class="lead">Things I’ve built in college so far.</p>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <article class="now">
+        <h3>Currently building</h3>
+        <div class="now-in">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3zM12 16v4M8 20h8M7 12l3-3 3 2 4-4"/></svg></span>
+          <div>
+            <p class="meta">Spring 2027 · TAMID Group, UNC Chapter</p>
+            <h4>New member education program</h4>
+            <p>Eight weekly meetings on consulting, investing, networking, and Israel’s economy, ending in a client presentation showcase.</p>
+            <ul><li><b>8</b>weekly meetings</li><li><b>10</b>slide decks</li><li><b>3</b>team projects</li></ul>
+          </div>
+        </div>
+      </article>
+
+      <div class="group"><h3>UNC and work</h3><p>Click a project to read more</p></div>
+      <!-- To add a project, copy one <details> block. Leave out the link line if there is no link:
+           <p><a href="https://...">Visit the project</a></p> -->
+      <details class="proj">
+        <summary>
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v12H3zM9 8V4h6v4M3 13h18M12 12v3"/></svg></span>
+          <span class="what"><span class="meta">December 2026 · TAMID Group, UNC Chapter</span><span class="name2">Career toolkit for new members</span><span>A set of guides that helps new members get ready for recruiting.</span></span>
+          <span class="open">Open</span>
+        </summary>
+        <ul class="dots"><li>Career playbook</li><li>Networking toolkit</li><li>Interview and resume guide</li></ul>
+      </details>
+      <details class="proj">
+        <summary>
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 14h6v6h-6zM10 7h7v7M14 17H7v-7"/></svg></span>
+          <span class="what"><span class="meta">Fall 2026 to present · New England Gift Associates</span><span class="name2">AI workflow automation</span><span>Using Claude and other AI tools to take manual work out of the company’s day.</span></span>
+          <span class="open">Open</span>
+        </summary>
+        <ul class="dots"><li>Look for inefficiencies in daily operations</li><li>Research and set up AI tools to automate workflows</li><li>Reduce manual tasks to save time and cost</li></ul>
+      </details>
     </div>
   </div>
 </section>
@@ -325,7 +371,7 @@
 </section>
 </main>
 
-<!-- FOOTER: contact -->
+<!-- FOOTER: shows on every page -->
 <footer id="contact">
   <div class="touch">
     <h2>Get in touch</h2>
@@ -377,6 +423,6 @@
       <path d="M168 440H472V454H168Z" fill="#fff"/><path d="M152 454H488V468H152Z" fill="#e3edf4"/><path d="M136 468H504V484H136Z" fill="#bdd2e0"/>
     </svg>
 </footer>
-<script src="script.js?v=10"></script>
+<script src="script.js?v=11"></script>
 </body>
 </html>
