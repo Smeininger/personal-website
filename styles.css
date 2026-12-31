@@ -74,6 +74,9 @@ nav a[aria-selected=true]{border-color:var(--blue);color:var(--deep)}
 .dots li{position:relative;padding-left:20px}
 .dots li+li{margin-top:7px}
 .dots li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--deep)}
+figure{margin:28px 0 0;max-width:760px}
+video{display:block;width:100%;height:auto;border-radius:10px;background:var(--ink)}
+figcaption{margin-top:10px;font-size:15px}
 .courses li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid #b9d0e0}
 .courses li:first-child{padding-top:3px}
 .after{margin-top:28px}
