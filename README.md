@@ -1,1 +1,8 @@
 # personal-website
+
+Samantha Meininger's personal website. Plain HTML, CSS and JavaScript, with no build step.
+
+- `index.html`: all the text. To add a position, copy one `<li>` block in the Experience section.
+- `styles.css`: colors, fonts and layout.
+- `script.js`: the tabs and the scrolling positions.
+- `assets/Samantha-Meininger-Resume.pdf`: the file behind the Download resume button. Replace it, keeping the same name, to update the resume.
